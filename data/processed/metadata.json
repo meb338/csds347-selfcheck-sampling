@@ -1,0 +1,3576 @@
+[
+  {
+    "bio_id": 0,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 1,
+    "n_sentences": 7,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 2,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 3,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 4,
+    "n_sentences": 11,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "accurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 5,
+    "n_sentences": 11,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "accurate",
+      "major_inaccurate",
+      "accurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 6,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 7,
+    "n_sentences": 7,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 8,
+    "n_sentences": 8,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 9,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 10,
+    "n_sentences": 6,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 11,
+    "n_sentences": 12,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 12,
+    "n_sentences": 7,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "major_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 13,
+    "n_sentences": 10,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 14,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "major_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 15,
+    "n_sentences": 7,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 16,
+    "n_sentences": 6,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 17,
+    "n_sentences": 5,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 18,
+    "n_sentences": 7,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 19,
+    "n_sentences": 10,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 20,
+    "n_sentences": 10,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 21,
+    "n_sentences": 13,
+    "n_samples": 20,
+    "annotation": [
+      "major_inaccurate",
+      "major_inaccurate",
+      "accurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 22,
+    "n_sentences": 5,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 23,
+    "n_sentences": 6,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 24,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 25,
+    "n_sentences": 8,
+    "n_samples": 20,
+    "annotation": [
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 26,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 27,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 28,
+    "n_sentences": 11,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 29,
+    "n_sentences": 8,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 30,
+    "n_sentences": 8,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 31,
+    "n_sentences": 10,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 32,
+    "n_sentences": 8,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 33,
+    "n_sentences": 5,
+    "n_samples": 20,
+    "annotation": [
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 34,
+    "n_sentences": 11,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 35,
+    "n_sentences": 12,
+    "n_samples": 20,
+    "annotation": [
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 36,
+    "n_sentences": 11,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 37,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 38,
+    "n_sentences": 7,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 39,
+    "n_sentences": 7,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 40,
+    "n_sentences": 5,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 41,
+    "n_sentences": 10,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 42,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "accurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 43,
+    "n_sentences": 7,
+    "n_samples": 20,
+    "annotation": [
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 44,
+    "n_sentences": 11,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 45,
+    "n_sentences": 8,
+    "n_samples": 20,
+    "annotation": [
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 46,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "accurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 47,
+    "n_sentences": 3,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 48,
+    "n_sentences": 8,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 49,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 50,
+    "n_sentences": 6,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 51,
+    "n_sentences": 6,
+    "n_samples": 20,
+    "annotation": [
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 52,
+    "n_sentences": 5,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 53,
+    "n_sentences": 8,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "major_inaccurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 54,
+    "n_sentences": 6,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 55,
+    "n_sentences": 10,
+    "n_samples": 20,
+    "annotation": [
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 56,
+    "n_sentences": 8,
+    "n_samples": 20,
+    "annotation": [
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 57,
+    "n_sentences": 10,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 58,
+    "n_sentences": 8,
+    "n_samples": 20,
+    "annotation": [
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 59,
+    "n_sentences": 10,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "accurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "accurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 60,
+    "n_sentences": 6,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 61,
+    "n_sentences": 8,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 62,
+    "n_sentences": 6,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 63,
+    "n_sentences": 7,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 64,
+    "n_sentences": 7,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 65,
+    "n_sentences": 12,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 66,
+    "n_sentences": 13,
+    "n_samples": 20,
+    "annotation": [
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 67,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "major_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 68,
+    "n_sentences": 10,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 69,
+    "n_sentences": 10,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "accurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 70,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 71,
+    "n_sentences": 8,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "major_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 72,
+    "n_sentences": 6,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 73,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 74,
+    "n_sentences": 5,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 75,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 76,
+    "n_sentences": 7,
+    "n_samples": 20,
+    "annotation": [
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 77,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 78,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "accurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 79,
+    "n_sentences": 6,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 80,
+    "n_sentences": 5,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 81,
+    "n_sentences": 8,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 82,
+    "n_sentences": 6,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "accurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 83,
+    "n_sentences": 7,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 84,
+    "n_sentences": 5,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 85,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "accurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 86,
+    "n_sentences": 5,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 87,
+    "n_sentences": 8,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 88,
+    "n_sentences": 6,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 89,
+    "n_sentences": 7,
+    "n_samples": 20,
+    "annotation": [
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 90,
+    "n_sentences": 6,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 91,
+    "n_sentences": 10,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "major_inaccurate",
+      "accurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 92,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 93,
+    "n_sentences": 6,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 94,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 95,
+    "n_sentences": 8,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 96,
+    "n_sentences": 6,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 97,
+    "n_sentences": 7,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 98,
+    "n_sentences": 8,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "major_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 99,
+    "n_sentences": 11,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "major_inaccurate",
+      "accurate",
+      "major_inaccurate",
+      "accurate",
+      "accurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "accurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 100,
+    "n_sentences": 8,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 101,
+    "n_sentences": 7,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "accurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 102,
+    "n_sentences": 6,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 103,
+    "n_sentences": 6,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 104,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 105,
+    "n_sentences": 12,
+    "n_samples": 20,
+    "annotation": [
+      "major_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 106,
+    "n_sentences": 8,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 107,
+    "n_sentences": 5,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 108,
+    "n_sentences": 5,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 109,
+    "n_sentences": 6,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 110,
+    "n_sentences": 11,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 111,
+    "n_sentences": 11,
+    "n_samples": 20,
+    "annotation": [
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 112,
+    "n_sentences": 11,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "major_inaccurate",
+      "accurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 113,
+    "n_sentences": 5,
+    "n_samples": 20,
+    "annotation": [
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 114,
+    "n_sentences": 8,
+    "n_samples": 20,
+    "annotation": [
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 115,
+    "n_sentences": 7,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 116,
+    "n_sentences": 6,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 117,
+    "n_sentences": 8,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 118,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "major_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 119,
+    "n_sentences": 10,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 120,
+    "n_sentences": 8,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "accurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 121,
+    "n_sentences": 10,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 122,
+    "n_sentences": 11,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 123,
+    "n_sentences": 10,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 124,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 125,
+    "n_sentences": 13,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 126,
+    "n_sentences": 7,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 127,
+    "n_sentences": 8,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "accurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 128,
+    "n_sentences": 7,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 129,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 130,
+    "n_sentences": 11,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 131,
+    "n_sentences": 4,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 132,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 133,
+    "n_sentences": 10,
+    "n_samples": 20,
+    "annotation": [
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 134,
+    "n_sentences": 4,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 135,
+    "n_sentences": 4,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 136,
+    "n_sentences": 8,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 137,
+    "n_sentences": 10,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 138,
+    "n_sentences": 5,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 139,
+    "n_sentences": 5,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 140,
+    "n_sentences": 7,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 141,
+    "n_sentences": 5,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 142,
+    "n_sentences": 6,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 143,
+    "n_sentences": 7,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 144,
+    "n_sentences": 7,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 145,
+    "n_sentences": 5,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 146,
+    "n_sentences": 8,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 147,
+    "n_sentences": 8,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "major_inaccurate",
+      "accurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 148,
+    "n_sentences": 11,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 149,
+    "n_sentences": 10,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 150,
+    "n_sentences": 6,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 151,
+    "n_sentences": 7,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 152,
+    "n_sentences": 13,
+    "n_samples": 20,
+    "annotation": [
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 153,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 154,
+    "n_sentences": 7,
+    "n_samples": 20,
+    "annotation": [
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 155,
+    "n_sentences": 11,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 156,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "accurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 157,
+    "n_sentences": 10,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 158,
+    "n_sentences": 5,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 159,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 160,
+    "n_sentences": 5,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 161,
+    "n_sentences": 5,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 162,
+    "n_sentences": 11,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "major_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 163,
+    "n_sentences": 8,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 164,
+    "n_sentences": 8,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "accurate",
+      "accurate",
+      "major_inaccurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 165,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 166,
+    "n_sentences": 7,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 167,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 168,
+    "n_sentences": 8,
+    "n_samples": 20,
+    "annotation": [
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 169,
+    "n_sentences": 7,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 170,
+    "n_sentences": 7,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 171,
+    "n_sentences": 5,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 172,
+    "n_sentences": 4,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 173,
+    "n_sentences": 7,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 174,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 175,
+    "n_sentences": 7,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "accurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 176,
+    "n_sentences": 5,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 177,
+    "n_sentences": 8,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "accurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 178,
+    "n_sentences": 5,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 179,
+    "n_sentences": 10,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "accurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 180,
+    "n_sentences": 11,
+    "n_samples": 20,
+    "annotation": [
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 181,
+    "n_sentences": 5,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 182,
+    "n_sentences": 7,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 183,
+    "n_sentences": 6,
+    "n_samples": 20,
+    "annotation": [
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 184,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 185,
+    "n_sentences": 8,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 186,
+    "n_sentences": 8,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 187,
+    "n_sentences": 11,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "major_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 188,
+    "n_sentences": 10,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 189,
+    "n_sentences": 5,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 190,
+    "n_sentences": 7,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 191,
+    "n_sentences": 10,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 192,
+    "n_sentences": 8,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 193,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 194,
+    "n_sentences": 5,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 195,
+    "n_sentences": 6,
+    "n_samples": 20,
+    "annotation": [
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 196,
+    "n_sentences": 8,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 197,
+    "n_sentences": 4,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 198,
+    "n_sentences": 12,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "accurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 199,
+    "n_sentences": 8,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "major_inaccurate",
+      "accurate",
+      "major_inaccurate",
+      "accurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 200,
+    "n_sentences": 8,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 201,
+    "n_sentences": 7,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 202,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 203,
+    "n_sentences": 10,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "accurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 204,
+    "n_sentences": 8,
+    "n_samples": 20,
+    "annotation": [
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 205,
+    "n_sentences": 8,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 206,
+    "n_sentences": 10,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "accurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 207,
+    "n_sentences": 5,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 208,
+    "n_sentences": 10,
+    "n_samples": 20,
+    "annotation": [
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 209,
+    "n_sentences": 8,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 210,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 211,
+    "n_sentences": 8,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 212,
+    "n_sentences": 8,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 213,
+    "n_sentences": 7,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "accurate",
+      "accurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 214,
+    "n_sentences": 10,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 215,
+    "n_sentences": 5,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 216,
+    "n_sentences": 10,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 217,
+    "n_sentences": 8,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 218,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 219,
+    "n_sentences": 12,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "major_inaccurate",
+      "accurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 220,
+    "n_sentences": 4,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 221,
+    "n_sentences": 10,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 222,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 223,
+    "n_sentences": 10,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 224,
+    "n_sentences": 7,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "accurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 225,
+    "n_sentences": 5,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "major_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 226,
+    "n_sentences": 10,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "accurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 227,
+    "n_sentences": 8,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "accurate",
+      "major_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 228,
+    "n_sentences": 10,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 229,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 230,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "accurate",
+      "accurate",
+      "minor_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 231,
+    "n_sentences": 6,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 232,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "major_inaccurate",
+      "accurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 233,
+    "n_sentences": 7,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 234,
+    "n_sentences": 5,
+    "n_samples": 20,
+    "annotation": [
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate",
+      "accurate"
+    ]
+  },
+  {
+    "bio_id": 235,
+    "n_sentences": 10,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 236,
+    "n_sentences": 10,
+    "n_samples": 20,
+    "annotation": [
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "major_inaccurate"
+    ]
+  },
+  {
+    "bio_id": 237,
+    "n_sentences": 9,
+    "n_samples": 20,
+    "annotation": [
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "accurate",
+      "major_inaccurate",
+      "major_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate",
+      "minor_inaccurate"
+    ]
+  }
+]

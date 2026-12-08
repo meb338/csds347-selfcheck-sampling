@@ -1,0 +1,39 @@
+Loading cached scores and annotations...
+Loaded 238 biographies, 1908 sentences, 38160 NLI scores
+
+===== FULL DATASET: ORIGINAL SAMPLE ORDER =====
+ run  original_order           method  auc_pr  auroc  spearman  pearson  avg_nli_per_sentence  avg_generated_per_bio  nli_savings_pct  generation_savings_pct
+   0            True          fixed_3  0.9099 0.8141    0.7329   0.7232                3.0000                 3.0000          85.0000                 85.0000
+   0            True          fixed_5  0.9171 0.8252    0.7402   0.7338                5.0000                 5.0000          75.0000                 75.0000
+   0            True         fixed_10  0.9220 0.8341    0.7432   0.7467               10.0000                10.0000          50.0000                 50.0000
+   0            True         fixed_20  0.9250 0.8369    0.7378   0.7414               20.0000                20.0000           0.0000                  0.0000
+   0            True uncertainty_0.25  0.9110 0.8179    0.7413   0.7294                4.2170                 8.1092          78.9151                 59.4538
+   0            True uncertainty_0.10  0.9132 0.8239    0.7316   0.7221                8.0776                17.2731          59.6122                 13.6345
+Completed 100/1000 permutations
+Completed 200/1000 permutations
+Completed 300/1000 permutations
+Completed 400/1000 permutations
+Completed 500/1000 permutations
+Completed 600/1000 permutations
+Completed 700/1000 permutations
+Completed 800/1000 permutations
+Completed 900/1000 permutations
+Completed 1000/1000 permutations
+
+===== PERMUTATION MEAN AND STANDARD DEVIATION =====
+          method  auc_pr_mean  auc_pr_std  spearman_mean  spearman_std  avg_nli_per_sentence_mean  avg_generated_per_bio_mean
+        fixed_10       0.9206      0.0023         0.7309        0.0069                    10.0000                     10.0000
+        fixed_20       0.9250      0.0000         0.7378        0.0000                    20.0000                     20.0000
+         fixed_3       0.9064      0.0045         0.7030        0.0159                     3.0000                      3.0000
+         fixed_5       0.9136      0.0035         0.7182        0.0116                     5.0000                      5.0000
+uncertainty_0.10       0.9098      0.0042         0.7197        0.0091                     8.3589                     17.5411
+uncertainty_0.25       0.9078      0.0044         0.7123        0.0123                     4.2612                      8.2528
+
+===== FIXED 5 VS FIXED 20: ORDER ROBUSTNESS =====
+  metric  mean_difference  std_difference     p05     p50     p95  pct_fixed5_better
+  auc_pr          -0.0114          0.0035 -0.0175 -0.0112 -0.0059             0.0000
+   auroc          -0.0179          0.0048 -0.0258 -0.0177 -0.0101             0.0000
+spearman          -0.0196          0.0116 -0.0379 -0.0194 -0.0008             4.4000
+ pearson          -0.0176          0.0108 -0.0357 -0.0176  0.0001             5.1000
+
+All results saved in data/results/
